@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dungeon Master IA: Comparador</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Roboto+Serif:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="chat-interface" class="container" style="display: none;">
+        <div id="chat-header">
+            <button id="back-to-menu" class="secondary-btn">⬅️ Volver al Gremio</button>
+            <h3>Aventura en curso</h3>
+            <span id="current-game-ids"></span>
+        </div>
+        
+        <div id="history-container"></div>
+        
+        <div id="input-area">
+            <textarea id="user-action-input" rows="3" placeholder="Describe tu acción con detalle, aventurero..."></textarea>
+            <button id="send-action-btn" class="primary-btn">Lanzar Acción</button>
+        </div>
+        <div id="loading-spinner" style="display: none;">🎲 El Destino se está forjando...</div>
+    </div>
+
+    <div id="initial-menu" class="container">
+        <h1>🧙‍♂️ Cripta del Comparador de DMs 📜</h1>
+        
+        <div id="config-screen">
+            <h3>Forjar Nueva Historia</h3>
+            <textarea id="system-prompt-input" rows="4" placeholder="Escribe el mundo, la misión y tu personaje, maestro de la narración."></textarea>
+            <button id="start-button" class="primary-btn">Empezar Nueva Partida</button>
+        </div>
+
+        <hr>
+
+        <div id="game-list-container">
+            <h3>Archivos del Gremio (Partidas Guardadas)</h3>
+            <div id="game-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
